@@ -9,8 +9,8 @@
 ### API Keys
    * Create Accounts with API providers links on home page and collect API keys
    * Use command sift -addkey -"PROVIDER" ie. `sift -addkey -neutrino` Use last switch to specify each provider
-   * some settings located in functions/fn_Settings.ps1
    * Create MASTERPASSWORD, use same for each entered KEY. Used as salt to encrypt keys for storing
+   * some settings located in functions/fn_Settings.ps1
    * Close PowerShell
 ### Use
    * Launch PowerShell
