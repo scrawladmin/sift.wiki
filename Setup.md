@@ -16,6 +16,7 @@
    * Launch PowerShell
    * use unlock command to load API keys `sift -unlock`
    * Ready to use. TIP: supports tab completion
+   * [Examples](https://github.com/scrawladmin/sift/blob/main/sift.ps1)
    * API output available in log folder 
    * API keys will be cached until PS exits
    
