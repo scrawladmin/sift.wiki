@@ -1,2 +1,2 @@
 
-See [setup](https://github.com/scrawladmin/sift/wiki/Setup)
+See [examples](https://github.com/scrawladmin/sift/blob/main/sift.ps1)
